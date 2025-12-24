@@ -22,7 +22,7 @@ const DeleteAccount = () => {
 
     try {
       const response = await axios.post(
-        "http://localhost:4055/api/users/deleteaccount-mobile",
+        "https://mastivibesdelete.onrender.com/api/users/deleteaccount-mobile",
         {
           mobile,
           reason

@@ -13,7 +13,7 @@ const ConfirmDeleteAccount = () => {
       setLoading(true);
       try {
         const response = await axios.get(
-          `http://localhost:4055/api/users/confirm-delete-account/${token}`
+          `https://mastivibesdelete.onrender.com/api/users/confirm-delete-account/${token}`
         );
 
         if (response.status === 200) {
